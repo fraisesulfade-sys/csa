@@ -1,0 +1,122 @@
+{
+ "capa": {
+  "arquivo": "00.jpg",
+  "y": 300,
+  "titulo": [
+   "achadinhos pra um",
+   "natal aconchegante",
+   "em casa"
+  ]
+ },
+ "produtos": [
+  {
+   "arquivo": "01.jpg",
+   "n": 1,
+   "nome": "mini pinheiros nevados",
+   "preco": 40.8,
+   "xy": [
+    90,
+    1480
+   ],
+   "a_partir": true
+  },
+  {
+   "arquivo": "02.jpg",
+   "n": 2,
+   "nome": "árvores decorativas",
+   "preco": 69.9,
+   "xy": [
+    70,
+    280
+   ]
+  },
+  {
+   "arquivo": "03.jpg",
+   "n": 3,
+   "nome": "presépio minimalista",
+   "preco": 39.99,
+   "xy": [
+    560,
+    300
+   ]
+  },
+  {
+   "arquivo": "04.jpg",
+   "n": 4,
+   "nome": "boleira de vidro",
+   "preco": 79.99,
+   "xy": [
+    70,
+    560
+   ]
+  },
+  {
+   "arquivo": "05.jpg",
+   "n": 5,
+   "nome": "velas de LED",
+   "preco": 42.74,
+   "xy": [
+    90,
+    280
+   ],
+   "a_partir": true
+  },
+  {
+   "arquivo": "06.jpg",
+   "n": 6,
+   "nome": "petisqueira com bandeja de bambu",
+   "preco": 75.99,
+   "xy": [
+    230,
+    260
+   ]
+  },
+  {
+   "arquivo": "07.jpg",
+   "n": 7,
+   "nome": "árvores de cerâmica iluminadas",
+   "preco": 29.9,
+   "xy": [
+    80,
+    420
+   ]
+  },
+  {
+   "arquivo": "08.jpg",
+   "n": 8,
+   "nome": "bolas de natal de tricô",
+   "preco": 22.41,
+   "xy": [
+    70,
+    880
+   ]
+  },
+  {
+   "arquivo": "09.jpg",
+   "n": 9,
+   "nome": "fio de luz de fada",
+   "preco": 7.9,
+   "xy": [
+    80,
+    300
+   ]
+  },
+  {
+   "arquivo": "10.jpg",
+   "n": 10,
+   "nome": "bolas de natal champanhe",
+   "preco": 17.9,
+   "xy": [
+    90,
+    1480
+   ],
+   "a_partir": true
+  }
+ ],
+ "final": [
+  "quer os links?",
+  "manda EU no direct",
+  "que eu te envio tudo",
+  "cafuné decor"
+ ]
+}
