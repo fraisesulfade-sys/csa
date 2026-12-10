@@ -1,0 +1,122 @@
+{
+ "veu": 110,
+ "capa": {
+  "arquivo": "00.jpg",
+  "y": 330,
+  "veu": 120,
+  "titulo": [
+   "achadinhos pra um",
+   "banheiro com",
+   "cara de spa"
+  ]
+ },
+ "produtos": [
+  {
+   "arquivo": "01.jpg",
+   "n": 1,
+   "nome": "espelho redondo com led 40 cm",
+   "preco": 74.99,
+   "xy": [
+    60,
+    1560
+   ],
+   "a_partir": true
+  },
+  {
+   "arquivo": "02.jpg",
+   "n": 2,
+   "nome": "kit lavabo de cerâmica",
+   "preco": 38.9,
+   "xy": [
+    60,
+    1600
+   ]
+  },
+  {
+   "arquivo": "03.jpg",
+   "n": 3,
+   "nome": "saboneteira de cimento",
+   "preco": 22.99,
+   "xy": [
+    60,
+    1650
+   ]
+  },
+  {
+   "arquivo": "04.jpg",
+   "n": 4,
+   "nome": "porta escovas canelado",
+   "preco": 23.43,
+   "xy": [
+    60,
+    1620
+   ]
+  },
+  {
+   "arquivo": "05.jpg",
+   "n": 5,
+   "nome": "difusor de varetas",
+   "preco": 75.99,
+   "xy": [
+    60,
+    1650
+   ]
+  },
+  {
+   "arquivo": "06.jpg",
+   "n": 6,
+   "nome": "vela aromática bamboo",
+   "preco": 49.9,
+   "xy": [
+    60,
+    300
+   ]
+  },
+  {
+   "arquivo": "07.jpg",
+   "n": 7,
+   "nome": "porta papel higiênico matelassê",
+   "preco": 18.42,
+   "xy": [
+    60,
+    300
+   ]
+  },
+  {
+   "arquivo": "08.jpg",
+   "n": 8,
+   "nome": "kit toalheiro dourado",
+   "preco": 159.0,
+   "xy": [
+    60,
+    1720
+   ]
+  },
+  {
+   "arquivo": "09.jpg",
+   "n": 9,
+   "nome": "porta toalha de rosto",
+   "preco": 33.5,
+   "xy": [
+    60,
+    300
+   ]
+  },
+  {
+   "arquivo": "10.jpg",
+   "n": 10,
+   "nome": "cesto de roupas",
+   "preco": 219.9,
+   "xy": [
+    60,
+    1650
+   ]
+  }
+ ],
+ "final": [
+  "quer os links?",
+  "manda EU no direct",
+  "que eu te envio tudo",
+  "cafuné decor"
+ ]
+}
