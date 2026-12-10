@@ -21,8 +21,15 @@ def estrela(d, cx, cy, r, cor=(255, 255, 255)):
     q = r * 0.28
     d.polygon([(cx, cy - r), (cx + q, cy - q), (cx + r, cy), (cx + q, cy + q), (cx, cy + r), (cx - q, cy + q), (cx - r, cy), (cx - q, cy - q)], fill=cor)
 
-def texto_sombra(base, xy, linhas, fontes, alinhar="left", entre=8):
-    """Texto branco com sombra suave (estilo legenda do TikTok)."""
+def texto_sombra(base, xy, linhas, fontes, alinhar="left", entre=8, veu=0):
+    """Texto branco com sombra suave (estilo legenda do TikTok). veu>0 escurece de leve o fundo do texto."""
+    if veu:
+        dd = ImageDraw.Draw(Image.new("L", (1, 1)))
+        larg = max(dd.textlength(l, font=f) for l, f in zip(linhas, fontes)); alt = sum(f.size + entre for f in fontes)
+        x0 = xy[0] - larg / 2 if alinhar == "center" else (xy[0] - larg if alinhar == "right" else xy[0])
+        m = Image.new("L", base.size, 0); ImageDraw.Draw(m).rounded_rectangle((x0 - 40, xy[1] - 30, x0 + larg + 40, xy[1] + alt + 30), 60, fill=veu)
+        m = m.filter(ImageFilter.GaussianBlur(40))
+        base = Image.composite(Image.new("RGB", base.size, (35, 25, 18)), base.convert("RGB"), m)
     camada = Image.new("RGBA", base.size, (0, 0, 0, 0)); sombra = Image.new("RGBA", base.size, (0, 0, 0, 0))
     d, ds = ImageDraw.Draw(camada), ImageDraw.Draw(sombra)
     x, y = xy
@@ -45,7 +52,7 @@ def montar(pasta_img, cfg_json, saida):
     capa = ajustar(os.path.join(pasta_img, cfg["capa"]["arquivo"]))
     f1 = fonte(66, "Bold")
     linhas = cfg["capa"]["titulo"]
-    capa = texto_sombra(capa, (W // 2, cfg["capa"].get("y", 330)), linhas, [f1] * len(linhas), "center", 14)
+    capa = texto_sombra(capa, (W // 2, cfg["capa"].get("y", 330)), linhas, [f1] * len(linhas), "center", 14, cfg["capa"].get("veu", 0))
     d = ImageDraw.Draw(capa); y0 = cfg["capa"].get("y", 330)
     estrela(d, 175, y0 - 30, 16); estrela(d, 905, y0 + 40, 11); estrela(d, 880, y0 + len(linhas) * 80 + 10, 18)
     capa.save(os.path.join(saida, "01.jpg"), quality=92)
@@ -54,7 +61,7 @@ def montar(pasta_img, cfg_json, saida):
     for i, p in enumerate(cfg["produtos"], 2):
         im = ajustar(os.path.join(pasta_img, p["arquivo"]))
         preco = ("a partir de " if p.get("a_partir") else "") + brl(p["preco"])
-        im = texto_sombra(im, tuple(p["xy"]), [f'{p["n"]} · {p["nome"]}', preco], [fn, fp], p.get("alinhar", "left"), 6)
+        im = texto_sombra(im, tuple(p["xy"]), [f'{p["n"]} · {p["nome"]}', preco], [fn, fp], p.get("alinhar", "left"), 6, p.get("veu", cfg.get("veu", 0)))
         im.save(os.path.join(saida, f"{i:02d}.jpg"), quality=92)
     # final
     fim = ajustar(os.path.join(pasta_img, cfg["capa"]["arquivo"])).filter(ImageFilter.GaussianBlur(28))

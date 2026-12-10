@@ -1,0 +1,122 @@
+{
+ "veu": 110,
+ "capa": {
+  "arquivo": "00.jpg",
+  "y": 330,
+  "veu": 120,
+  "titulo": [
+   "achadinhos pra uma",
+   "cozinha com cara",
+   "de revista"
+  ]
+ },
+ "produtos": [
+  {
+   "arquivo": "01.jpg",
+   "n": 1,
+   "nome": "potes herméticos fido",
+   "preco": 50.38,
+   "xy": [
+    60,
+    1560
+   ]
+  },
+  {
+   "arquivo": "02.jpg",
+   "n": 2,
+   "nome": "galheteiro de vidro",
+   "preco": 45.9,
+   "xy": [
+    60,
+    1600
+   ]
+  },
+  {
+   "arquivo": "03.jpg",
+   "n": 3,
+   "nome": "moedor de madeira",
+   "preco": 28.99,
+   "xy": [
+    60,
+    1580
+   ]
+  },
+  {
+   "arquivo": "04.jpg",
+   "n": 4,
+   "nome": "porta condimentos com bambu",
+   "preco": 17.99,
+   "xy": [
+    60,
+    1560
+   ]
+  },
+  {
+   "arquivo": "05.jpg",
+   "n": 5,
+   "nome": "potes de tempero com tampa de bambu",
+   "preco": 29.8,
+   "xy": [
+    90,
+    1300
+   ],
+   "a_partir": true
+  },
+  {
+   "arquivo": "06.jpg",
+   "n": 6,
+   "nome": "dispenser de detergente",
+   "preco": 15.0,
+   "xy": [
+    60,
+    520
+   ]
+  },
+  {
+   "arquivo": "07.jpg",
+   "n": 7,
+   "nome": "utensílios de silicone",
+   "preco": 48.78,
+   "xy": [
+    60,
+    300
+   ]
+  },
+  {
+   "arquivo": "08.jpg",
+   "n": 8,
+   "nome": "açucareiro de cristal",
+   "preco": 30.87,
+   "xy": [
+    60,
+    1620
+   ]
+  },
+  {
+   "arquivo": "09.jpg",
+   "n": 9,
+   "nome": "cestos aramados",
+   "preco": 85.19,
+   "xy": [
+    60,
+    300
+   ]
+  },
+  {
+   "arquivo": "10.jpg",
+   "n": 10,
+   "nome": "fruteira de chão",
+   "preco": 119.0,
+   "xy": [
+    560,
+    300
+   ]
+  }
+ ],
+ "final": [
+  "quer os links?",
+  "manda EU no direct",
+  "que eu te envio tudo",
+  "cafuné decor"
+ ]
+}
