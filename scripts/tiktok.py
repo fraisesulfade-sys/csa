@@ -40,7 +40,10 @@ def token():
 def postar(base_url, n, arq_legenda):
     tk = token()
     legenda = open(arq_legenda, encoding="utf-8").read().strip()
-    titulo = legenda.split("\n")[0][:90]
+    titulo = legenda.split("\n")[0]
+    while len(titulo.encode("utf-16-le")) // 2 > 90:  # o TikTok conta em UTF-16 (emoji = 2)
+        titulo = titulo[:-1]
+    titulo = titulo.rstrip()
     fotos = [f"{base_url.rstrip('/')}/{i:02d}.jpg" for i in range(1, int(n) + 1)]
     r = post_json(f"{API}/v2/post/publish/content/init/", tk, {
         "post_info": {"title": titulo, "description": legenda[:4000]},
